@@ -1,0 +1,35 @@
+{
+  "name": "routeforge",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "services/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev",
+    "dev:mobile": "npm run dev --workspace=@routeforge/mobile",
+    "dev:admin": "npm run dev --workspace=@routeforge/admin",
+
+    "build": "turbo run build",
+    "build:mobile": "npm run build --workspace=@routeforge/mobile",
+    "build:admin": "npm run build --workspace=@routeforge/admin",
+
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "clean": "turbo run clean"
+  },
+  "devDependencies": {
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "turbo": "^2.5.0"
+  },
+  "overrides": {
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

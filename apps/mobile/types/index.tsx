@@ -1,9 +1,13 @@
 import React from 'react'
+import { View, Text } from 'react-native'
 
-function index() {
+function Index() {
   return (
-    <div>index</div>
+    <View>
+
+      <Text>index</Text>
+    </View>
   )
 }
 
-export default index
+export default Index

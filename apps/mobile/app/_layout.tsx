@@ -5,10 +5,9 @@ import { Stack } from "expo-router";
 import React from "react";
 import { StatusBar } from "expo-status-bar";
 
-export const unstable_setings = {
+export const unstable_settings = {
   anchor: "(tabs)",
 };
-
 const routeForgeNavigationTheme = {
   dark: false,
   colors: {

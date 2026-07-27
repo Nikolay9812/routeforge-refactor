@@ -4,7 +4,7 @@ import { View, Text } from "react-native";
 function report() {
   return (
     <View>
-      <Text>maildadsdabox</Text>
+      <Text>Report</Text>
     </View>
   );
 }
